@@ -108,9 +108,9 @@
 
 ***
 
-# 📃 **BOARD**
+# 📃 **Payment**
 
-#### **TABLE : Boards**
+#### **TABLE : Payments**
 
 | Field        | Type         | Null | Key | Default | Extra          |
 | ------------ | ------------ | ---- | --- | ------- | -------------- |
