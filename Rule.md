@@ -41,5 +41,5 @@ $ git commit -m "Completed : #13 togglebutton" // 13 토글기능 기능을 완�
 - ClientSide
 ex) Home.js / MovieList.js
 ### node & npm 버전
-- Node v 12.18.3
-- NPM v 7.15.1
+- Node v 14.17.6
+- NPM v 6.14.15
